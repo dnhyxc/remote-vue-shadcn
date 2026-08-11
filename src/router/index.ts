@@ -1,35 +1,30 @@
-import { createRouter, createWebHistory } from 'vue-router';
+import {
+	createMemoryHistory,
+	createRouter,
+	createWebHistory,
+	type Router,
+	type RouterHistory,
+} from 'vue-router';
 import HomePage from '@/views/home/HomePage.vue';
-import StyleIsolationLab from '@/views/style-isolation-lab/App.vue';
-import type { HostBridgeProps } from '@/types/host';
+import InfoPage from '@/views/info/App.vue';
+import DetailPage from '@/views/detail/index.vue';
 
-/** 独立预览用的 mock Host bridge（与 Host 注入形状一致） */
-const previewBridge: HostBridgeProps = {
-	api: {
-		theme: 'light',
-		locale: 'zh-CN',
-		ui: {
-			showToast: ({ message }) => {
-				console.info('[preview toast]', message);
-			},
-		},
-	},
-	plugin: {
-		id: 'vueStyleIsolationLab',
-		version: '1.0.0',
-		routePath: '/vue-style-lab',
-	},
-};
+const routes = [
+	{ path: '/', name: 'home', component: HomePage },
+	{ path: '/info', name: 'info', component: InfoPage },
+	{ path: '/detail', name: 'detail', component: DetailPage },
+];
 
-export const router = createRouter({
-	history: createWebHistory(),
-	routes: [
-		{ path: '/', name: 'home', component: HomePage },
-		{
-			path: '/style-isolation-lab',
-			name: 'lab',
-			component: StyleIsolationLab,
-			props: { bridge: previewBridge },
-		},
-	],
-});
+export function createAppRouter(
+	history: RouterHistory = createWebHistory(),
+): Router {
+	return createRouter({ history, routes });
+}
+
+/** 独立预览 */
+export const router = createAppRouter(createWebHistory());
+
+/** Host 嵌入（不改写主站 URL） */
+export function createHostRouter(): Router {
+	return createAppRouter(createMemoryHistory());
+}

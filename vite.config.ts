@@ -41,7 +41,7 @@ export default defineConfig(({ mode }) => {
 				manifest: true,
 				exposes: {
 					'./StyleIsolationLab':
-						'./src/views/style-isolation-lab/index.ts',
+						'./src/views/info/index.ts',
 				},
 				// Host 不装 / 不 shared vue；本 Remote 自带 runtime + mount API
 				shared: {

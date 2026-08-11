@@ -25,7 +25,7 @@ import { Button } from '@/components/ui/button';
 			）。
 		</p>
 		<Button as-child class="bg-teal-500 text-white hover:bg-teal-600">
-			<RouterLink to="/style-isolation-lab">打开实验室页</RouterLink>
+			<RouterLink to="/info">打开实验室页</RouterLink>
 		</Button>
 	</div>
 </template>
