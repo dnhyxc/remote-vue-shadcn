@@ -1,5 +1,5 @@
 {
-	"name": "micro-vue",
+	"name": "remote-vue-shadcn",
 	"private": true,
 	"version": "1.0.0",
 	"type": "module",
@@ -8,7 +8,7 @@
 		"build": "vite build",
 		"preview": "vite preview",
 		"typecheck": "vue-tsc -b --noEmit",
-		"publish": "dnhyxc-ci publish microVue",
+		"publish": "dnhyxc-ci publish remoteVueShadcn",
 		"deploy": "pnpm run build && pnpm run publish",
 		"restart": "npx dnhyxc-ci restart server -rsc 'pm2 restart server'"
 	},

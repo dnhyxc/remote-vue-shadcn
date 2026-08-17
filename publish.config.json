@@ -12,11 +12,11 @@
 		"restartPath": "/usr/local/dnhyxc-ai/server"
 	},
 	"restartScript": "pm2 restart server",
-	"microVue": {
-		"name": "micro-vue",
+	"remoteVueShadcn": {
+		"name": "remoteVueShadcn",
 		"localFilePath": {
-			"mac": "/Users/dnhyxc/Documents/code/micro-vue",
-			"windows": "E:\\code\\micro-vue"
+			"mac": "/Users/dnhyxc/Documents/code/micro-apps/remote-vue-shadcn",
+			"windows": "E:\\code\\micro-apps\\remote-vue-shadcn"
 		},
 		"remoteFilePath": "/usr/local/nginx/micro-vue",
 		"isServer": false
