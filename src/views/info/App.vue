@@ -124,7 +124,7 @@ function goDetail() {
 		</section>
 
 		<div class="flex justify-center py-1">
-			<Button class="bg-teal-500 px-6 text-white hover:bg-teal-600" @click="goDetail">
+			<Button class="px-6" @click="goDetail">
 				跳转到详情页
 				<ArrowRight class="size-4" />
 			</Button>
