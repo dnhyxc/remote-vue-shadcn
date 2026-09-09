@@ -14,7 +14,7 @@ import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { toast } from 'vue-sonner';
 import { Button } from '@/components/ui/button';
-import { useHostBridge } from '@/composables/useHostBridge';
+import { useHostBridge } from '@/hooks/useHostBridge';
 import {
 	ContextMenu,
 	ContextMenuContent,

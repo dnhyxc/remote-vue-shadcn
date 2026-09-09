@@ -3,7 +3,7 @@ import { ArrowLeft, FileText, FlaskConical } from '@lucide/vue';
 import { computed } from 'vue';
 import { useRouter } from 'vue-router';
 import { Button } from '@/components/ui/button';
-import { useHostBridge } from '@/composables/useHostBridge';
+import { useHostBridge } from '@/hooks/useHostBridge';
 
 const bridge = useHostBridge();
 const router = useRouter();
